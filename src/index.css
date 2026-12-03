@@ -1,0 +1,204 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import "tailwindcss";
+
+
+
+@theme {
+  /* Font family */
+  --font-sans: "Poppins", sans-serif;
+
+  /* Headings (weight 600 built in) */
+  --text-heading-hero: 2rem; /* 32px */
+  --text-heading-hero--line-height: 2.75rem; /* 44px */
+  --text-heading-hero--font-weight: 600;
+
+  --text-heading-xl: 1.75rem; /* 28px */
+  --text-heading-xl--line-height: 2.5rem; /* 40px */
+  --text-heading-xl--font-weight: 600;
+
+  --text-heading-l: 1.5rem; /* 24px */
+  --text-heading-l--line-height: 2.25rem; /* 36px */
+  --text-heading-l--font-weight: 600;
+
+  --text-heading-m: 1.25rem; /* 20px */
+  --text-heading-m--line-height: 2rem; /* 32px */
+  --text-heading-m--font-weight: 600;
+
+  --text-heading-s: 1.125rem; /* 18px */
+  --text-heading-s--line-height: 1.75rem; /* 28px */
+  --text-heading-s--font-weight: 600;
+
+  --text-heading-xs: 1rem; /* 16px */
+  --text-heading-xs--line-height: 1.625rem; /* 26px */
+  --text-heading-xs--font-weight: 600;
+
+  /* Text (choose the weight in JSX) */
+  --text-body-l: 1rem; /* 16px */
+  --text-body-l--line-height: 1.5rem; /* 24px */
+
+  --text-body-base: 0.875rem; /* 14px */
+  --text-body-base--line-height: 1.25rem; /* 20px */
+
+  --text-body-s: 0.75rem; /* 12px */
+  --text-body-s--line-height: 1.125rem; /* 18px */
+
+  --text-body-xs: 0.625rem; /* 10px */
+  --text-body-xs--line-height: 1rem; /* 16px */
+
+  --text-body-xxs: 0.5rem; /* 8px */
+  --text-body-xxs--line-height: 0.875rem; /* 14px */
+
+  /* Brand Colours*/
+
+  --color-brand-blue: #140a33;
+  --color-brand-yellow: #febc22;
+  --color-brand-white: #ffffff;
+
+  /* Feedback Colours*/
+
+  --color-accent-blue: #86bae0;
+  --color-accent-green: #20b37b;
+  --color-accent-orange: #ff8014;
+  --color-accent-destructive: #d01400;
+
+  /* Shades of Blue*/
+
+  --color-brand-blue: #140a33;
+  --color-brand-blue10: #2c2347;
+  --color-brand-blue20: #433b5c;
+  --color-brand-blue30: #5b5470;
+  --color-brand-blue40: #726c85;
+  --color-brand-blue50: #8a8599;
+  --color-brand-blue60: #a19dad;
+  --color-brand-blue70: #b9b6c2;
+  --color-brand-blue80: #d0ced6;
+  --color-brand-blue90: #e8e7eb;
+  --color-brand-blue97: #f8f8f9;
+  --color-brand-blue200: #100829;
+
+  /* Shades of Yellow*/
+
+  --color-brand-yellow: #febc22;
+  --color-brand-yellow10: #fec338;
+  --color-brand-yellow20: #fec94e;
+  --color-brand-yellow30: #fed064;
+  --color-brand-yellow40: #fed77a;
+  --color-brand-yellow50: #ffde91;
+  --color-brand-yellow60: #ffe4a7;
+  --color-brand-yellow70: #ffebbd;
+  --color-brand-yellow80: #fff2d3;
+  --color-brand-yellow90: #fff8e9;
+
+  /* Shades of Lake Blue*/
+
+  --color-support-blue: #86bae0;
+  --color-support-blue60: #cfe3f3;
+  --color-support-blue80: #e7f1f9;
+
+  /* Shades of Adventure Orange*/
+
+  --color-support-orange: #ff8014;
+  --color-support-orange60: #ffcca1;
+  --color-support-orange80: #ffe6d0;
+
+  /* Shades of Sunrise Pink*/
+
+  --color-support-pink: #fcb7a7;
+  --color-support-pink60: #fee2dc;
+  --color-support-pink80: #fef1ed;
+
+  /* Shades of Sunrise Pink*/
+
+  --color-support-green: #20b37b;
+  --color-support-green60: #a6e1ca;
+  --color-support-green80: #d2f0e5;
+
+  /* Shades of Destructive*/
+
+  --color-feedback-destructive: #d01400;
+  --color-feedback-destructive80: #f6d0cc;
+  --color-feedback-destructive90: #fae8e6;
+
+  /* Neutral colours */
+
+  --color-neutral-grey: #3b4252;
+  --color-neutral-white: #ffffff;
+
+  /* Transparency colours */
+
+  --color-opacity-black-alpha70: #000000b3;
+  --color-opacity-black-alpha10: #0000001a;
+
+  /* Shades of Grey */
+
+  --color-neutral-grey: #3b4252;
+  --color-neutral-grey10: #4f5563;
+  --color-neutral-grey20: #626875;
+  --color-neutral-grey30: #767b86;
+  --color-neutral-grey40: #898e97;
+  --color-neutral-grey50: #9da1a9;
+  --color-neutral-grey60: #b1b3ba;
+  --color-neutral-grey70: #c4c6cb;
+  --color-neutral-grey80: #d8d9dc;
+  --color-neutral-grey90: #ebecee;
+
+  /* Support Focus */
+
+  --color-support-focus: #0060df;
+
+ /* Spacing */
+
+  --spacing: initial;
+  --spacing-0: 0px;
+  --spacing-4: 4px;
+  --spacing-8: 8px;
+  --spacing-12: 12px;
+  --spacing-16: 16px;
+  --spacing-24: 24px;
+  --spacing-40: 40px;
+  --spacing-48: 48px;
+  --spacing-64: 64px;
+  --spacing-80: 80px;
+  --spacing-96: 96px;
+  --spacing-160: 160px;
+}
+
+/* Large (desktop) sizes */
+@media (min-width: 768px) {
+  :root {
+    /* Headings */
+    --text-heading-hero: 3rem; /* 48px */
+    --text-heading-hero--line-height: 3.75rem; /* 60px */
+
+    --text-heading-xl: 2.5rem; /* 40px */
+    --text-heading-xl--line-height: 3.25rem; /* 52px */
+
+    --text-heading-l: 2rem; /* 32px */
+    --text-heading-l--line-height: 2.75rem; /* 44px */
+
+    --text-heading-m: 1.75rem; /* 28px */
+    --text-heading-m--line-height: 2.5rem; /* 40px */
+
+    --text-heading-s: 1.5rem; /* 24px */
+    --text-heading-s--line-height: 2.25rem; /* 36px */
+
+    --text-heading-xs: 1.25rem; /* 20px */
+    --text-heading-xs--line-height: 2rem; /* 32px */
+
+    /* Text */
+    --text-body-l: 1.25rem; /* 20px */
+    --text-body-l--line-height: 2rem; /* 32px */
+
+    --text-body-base: 1rem; /* 16px */
+    --text-body-base--line-height: 1.5rem; /* 24px */
+
+    --text-body-s: 0.875rem; /* 14px */
+    --text-body-s--line-height: 1.25rem; /* 20px */
+
+    --text-body-xs: 0.75rem; /* 12px */
+    --text-body-xs--line-height: 1.125rem; /* 18px */
+
+    --text-body-xxs: 0.625rem; /* 10px */
+    --text-body-xxs--line-height: 1rem; /* 16px */
+  }
+}
