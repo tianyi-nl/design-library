@@ -1,9 +1,9 @@
 import React from 'react'
 
-function Input() {
+function InputDocumentation() {
   return (
     <div>Input Documentation</div>
   )
 }
 
-export default Input
+export default InputDocumentation
