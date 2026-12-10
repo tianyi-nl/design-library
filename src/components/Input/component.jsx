@@ -55,7 +55,7 @@ function Input({
   state = "default",
   ...rest
 }) {
-  const id = useId;
+  const id = useId();
 
   const look = disabled ? "disabled" : status !== "default" ? status : state;
 
@@ -67,7 +67,7 @@ function Input({
         </label>
       )}
 
-      <Input
+      <input
         id={id}
         disabled={disabled}
         aria-invalid={status === "error"}
@@ -75,6 +75,7 @@ function Input({
         className={`w-full rounded-lg border-2 px-16 py-12 text-body-base
         placeholder:text-brand-blue60 outline-none transition-colors
         ${inputStyles[look]}`}
+        {...rest}
       />
       {message && status !== "default" && (
         <p
