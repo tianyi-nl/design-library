@@ -23,8 +23,8 @@ function Home() {
       path: "header",
     },
     {
-      name: "Spinner",
-      path: "spinner",
+      name: "Loader",
+      path: "loader",
     },
     {
       name: "Card",
