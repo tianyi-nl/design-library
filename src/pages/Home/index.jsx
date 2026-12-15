@@ -15,8 +15,8 @@ function Home() {
       path: "input",
     },
     {
-      name: "Select",
-      path: "select",
+      name: "Tab",
+      path: "tab",
     },
     {
       name: "Header",
