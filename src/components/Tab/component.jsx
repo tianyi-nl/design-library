@@ -1,7 +1,7 @@
 import React from "react";
 import { useState } from "react";
 
-const textStyle = {
+const textStyles = {
   default: {
     active: "text-brand-blue",
     inactive: "text-brand-blue40 hover: text-brand-blue20",
@@ -33,7 +33,7 @@ const lineStyles = {
 
 const forcedFocus = "ring-2 ring-inset ring-support-focus rounded-md";
 
-function Tab({
+export function Tab({
   label,
   icon,
   active = false,
@@ -91,4 +91,4 @@ function Tabs({ tabs, defaultIndex = 0 }) {
   );
 }
 
-export default Tab;
+export default Tabs;
