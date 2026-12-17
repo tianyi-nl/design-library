@@ -1,6 +1,4 @@
-// The index file simply makes the component easier to import.
-
-import React from "react";
+import { Fragment } from "react";
 import Button from "./component";
 
 const FrameIcon = () => (
@@ -16,103 +14,57 @@ const FrameIcon = () => (
   </svg>
 );
 
+const rows = [
+  { name: "Default", props: {} },
+  { name: "Hover", props: { state: "hover" } },
+  { name: "Pressed", props: { state: "pressed" } },
+  { name: "Focus", props: { state: "focus" } },
+  { name: "Disabled", props: { disabled: true } },
+];
+
+const variants = ["primary", "secondary", "tertiary"];
+const sizeList = ["large", "small"];
+
 function ButtonDocumentation() {
   return (
-    <div className="flex flex-col gap-96">
-      <div className="grid grid-cols-[100px_auto_auto] items-center justify-start gap-x-80 gap-y-40">
-        {/* Header row */}
-        <span />
-        <span className="font-semibold">Large (desktop)</span>
-        <span className="font-semibold">Small (mobile)</span>
+    <div className="grid grid-cols-[100px_repeat(6,auto)] items-center justify-start gap-x-64 gap-y-24">
+      {/* Header row 1: variant names, each spanning two columns */}
+      <span />
+      {variants.map((variant) => (
+        <span key={variant} className="col-span-2 font-semibold capitalize">
+          {variant}
+        </span>
+      ))}
 
-        {/* Default */}
-        <span className="text-neutral-grey">Default</span>
-        <div>
-          <Button title="Label" size="large" icon={<FrameIcon />} />
-        </div>
-        <div>
-          <Button title="Label" size="small" icon={<FrameIcon />} />
-        </div>
+      {/* Header row 2: Large / Small under each variant */}
+      <span />
+      {variants.flatMap((variant) =>
+        sizeList.map((size) => (
+          <span key={`${variant}-${size}`} className="text-neutral-grey capitalize">
+            {size}
+          </span>
+        ))
+      )}
 
-        {/* Hover */}
-        <span className="text-neutral-grey">Hover</span>
-        <div>
-          <Button
-            title="Label"
-            size="large"
-            icon={<FrameIcon />}
-            state="hover"
-          />
-        </div>
-        <div>
-          <Button
-            title="Label"
-            size="small"
-            icon={<FrameIcon />}
-            state="hover"
-          />
-        </div>
-
-        {/* Pressed */}
-        <span className="text-neutral-grey">Pressed</span>
-        <div>
-          <Button
-            title="Label"
-            size="large"
-            icon={<FrameIcon />}
-            state="pressed"
-          />
-        </div>
-        <div>
-          <Button
-            title="Label"
-            size="small"
-            icon={<FrameIcon />}
-            state="pressed"
-          />
-        </div>
-
-        {/* Focus */}
-        <span className="text-neutral-grey">Focus</span>
-        <div>
-          <Button
-            title="Label"
-            size="large"
-            icon={<FrameIcon />}
-            state="focus"
-          />
-        </div>
-        <div>
-          <Button
-            title="Label"
-            size="small"
-            icon={<FrameIcon />}
-            state="focus"
-          />
-        </div>
-
-        {/* Disabled */}
-        <span className="text-neutral-grey">Disabled</span>
-        <div>
-          <Button title="Label" size="large" icon={<FrameIcon />} disabled />
-        </div>
-        <div>
-          <Button title="Label" size="small" icon={<FrameIcon />} disabled />
-        </div>
-      </div>
-
-      {/* Responsive example */}
-      <div className="grid grid-cols-[100px_auto_auto] items-center justify-start gap-x-80 gap-y-40">
-        <span />
-        <div className="flex flex-col items-start gap-40">
-          <span className="font-semibold">Responsive (default)</span>
-          <Button
-            title="Label"
-            icon={<FrameIcon />}
-            onClick={() => alert("Button clicked")}
-          />
-        </div>
-      </div>
+      {/* One row per state */}
+      {rows.map(({ name, props }) => (
+        <Fragment key={name}>
+          <span className="text-neutral-grey">{name}</span>
+          {variants.flatMap((variant) =>
+            sizeList.map((size) => (
+              <div key={`${variant}-${size}`}>
+                <Button
+                  title="Label"
+                  variant={variant}
+                  size={size}
+                  icon={<FrameIcon />}
+                  {...props}
+                />
+              </div>
+            ))
+          )}
+        </Fragment>
+      ))}
     </div>
   );
 }

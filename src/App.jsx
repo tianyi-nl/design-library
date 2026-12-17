@@ -4,6 +4,7 @@ import Button from "./components/Button"
 import Input from "./components/Input"
 import Loader from './components/Loader';
 import Tab from './components/Tab'
+import Modal from './components/Modal';
 
 function App() {
   return (
@@ -12,8 +13,9 @@ function App() {
         <Route path="/" element={<Home />}>
           <Route path="button" element={<Button />} />
           <Route path="input" element={<Input />} />
-           <Route path="Loader" element={<Loader />} />
-           <Route path="Tab" element={<Tab />} />
+           <Route path="loader" element={<Loader />} />
+           <Route path="tab" element={<Tab />} />
+           <Route path="modal" element={<Modal />} />
         </Route>
       </Routes>
     </BrowserRouter>
