@@ -5,6 +5,7 @@ import Input from "./components/Input"
 import Loader from './components/Loader';
 import Tab from './components/Tab'
 import Modal from './components/Modal';
+import Accordion from './components/Accordion';
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
            <Route path="loader" element={<Loader />} />
            <Route path="tab" element={<Tab />} />
            <Route path="modal" element={<Modal />} />
+           <Route path="accordion" element={<Accordion />} />
         </Route>
       </Routes>
     </BrowserRouter>

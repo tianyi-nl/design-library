@@ -19,8 +19,8 @@ function Home() {
       path: "tab",
     },
     {
-      name: "Header",
-      path: "header",
+      name: "Accordion",
+      path: "accordion",
     },
     {
       name: "Loader",
