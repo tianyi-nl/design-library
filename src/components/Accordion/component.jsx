@@ -1,5 +1,5 @@
 import React from "react";
-import { useId } from "react";
+import { useId, useState } from "react";
 
 const ChevronIcon = ({ open }) => (
   <svg
@@ -71,8 +71,24 @@ export function AccordionItem({
 
 
 
-function Accordion() {
-  return <div>Accordion</div>;
+function Accordion({ items, defaultIndex = null }) {
+  const [openIndex, setOpenIndex] = useState(defaultIndex);
+
+  return (
+    <div className="divide-y-1 divide-brand-blue80 overflow-hidden rounded-lg border-1 border-brand-blue80">
+      {items.map((item, index) => (
+        <AccordionItem
+          key={index}
+          title={item.title}
+          bordered={false}
+          open={index === openIndex}
+          onToggle={() => setOpenIndex(index === openIndex ? null : index)}
+        >
+          {item.content}
+        </AccordionItem>
+      ))}
+    </div>
+  );
 }
 
 export default Accordion;
