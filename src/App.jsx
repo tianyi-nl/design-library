@@ -1,11 +1,12 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import Home from './pages/Home';
-import Button from "./components/Button"
-import Input from "./components/Input"
-import Loader from './components/Loader';
-import Tab from './components/Tab'
-import Modal from './components/Modal';
-import Accordion from './components/Accordion';
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./pages/Home";
+import Button from "./components/Button";
+import Input from "./components/Input";
+import Loader from "./components/Loader";
+import Tab from "./components/Tab";
+import Modal from "./components/Modal";
+import Accordion from "./components/Accordion";
+import Checkbox from "./components/Checkbox";
 
 function App() {
   return (
@@ -14,10 +15,11 @@ function App() {
         <Route path="/" element={<Home />}>
           <Route path="button" element={<Button />} />
           <Route path="input" element={<Input />} />
-           <Route path="loader" element={<Loader />} />
-           <Route path="tab" element={<Tab />} />
-           <Route path="modal" element={<Modal />} />
-           <Route path="accordion" element={<Accordion />} />
+          <Route path="loader" element={<Loader />} />
+          <Route path="tab" element={<Tab />} />
+          <Route path="modal" element={<Modal />} />
+          <Route path="accordion" element={<Accordion />} />
+          <Route path="checkbox" element={<Checkbox />} />
         </Route>
       </Routes>
     </BrowserRouter>

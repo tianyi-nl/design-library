@@ -27,8 +27,8 @@ function Home() {
       path: "loader",
     },
     {
-      name: "Card",
-      path: "card",
+      name: "Checkbox",
+      path: "checkbox",
     },
     {
       name: "Table",
