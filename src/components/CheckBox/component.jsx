@@ -38,7 +38,7 @@ const sizes = {
 const boxStyles = {
   default:
     "bg-white border-brand-blue70 text-transparent " +
-    "group-hover:border-brand-blue60" +
+    "group-hover:border-brand-blue60 " +
     "peer-checked:bg-brand-yellow peer-checked:border-brand-yellow peer-checked:text-brand-blue " +
     "group-hover:peer-checked:bg-brand-yellow20 group-hover:peer-checked:border-brand-yellow20 " +
     "peer-focus-visible:ring-2 peer-focus-visible:ring-support-focus peer-focus-visible:ring-offset-2",
