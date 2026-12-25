@@ -31,8 +31,8 @@ function Home() {
       path: "checkbox",
     },
     {
-      name: "Table",
-      path: "table",
+      name: "Badge",
+      path: "badge",
     },
     {
       name: "Modal",

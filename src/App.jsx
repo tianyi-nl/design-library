@@ -7,6 +7,7 @@ import Tab from "./components/Tab";
 import Modal from "./components/Modal";
 import Accordion from "./components/Accordion";
 import Checkbox from "./components/Checkbox";
+import Badge from "./components/Badge";
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
           <Route path="modal" element={<Modal />} />
           <Route path="accordion" element={<Accordion />} />
           <Route path="checkbox" element={<Checkbox />} />
+           <Route path="badge" element={<Badge />} />
         </Route>
       </Routes>
     </BrowserRouter>
