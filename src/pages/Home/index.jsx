@@ -42,6 +42,10 @@ function Home() {
       name: "FeedbackBanner",
       path: "feedbackbanner",
     },
+     {
+      name: "Toasts",
+      path: "toasts",
+    }
     
   ];
 

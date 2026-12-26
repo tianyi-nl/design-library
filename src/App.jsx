@@ -9,6 +9,7 @@ import Accordion from "./components/Accordion";
 import Checkbox from "./components/Checkbox";
 import Badge from "./components/Badge";
 import FeedbackBanner from "./components/FeedbackBanner";
+import Toasts from "./components/Toasts";
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
           <Route path="checkbox" element={<Checkbox />} />
            <Route path="badge" element={<Badge />} />
            <Route path="feedbackbanner" element={<FeedbackBanner />} />
+           <Route path="toasts" element={<Toasts />} />
         </Route>
       </Routes>
     </BrowserRouter>
