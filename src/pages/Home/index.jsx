@@ -39,9 +39,10 @@ function Home() {
       path: "modal",
     },
     {
-      name: "Autocomplete",
-      path: "autocomplete",
+      name: "FeedbackBanner",
+      path: "feedbackbanner",
     },
+    
   ];
 
   return (
