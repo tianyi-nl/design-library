@@ -11,6 +11,7 @@ import Badge from "./components/Badge";
 import FeedbackBanner from "./components/FeedbackBanner";
 import Toasts from "./components/Toasts";
 import Tooltip from "./components/Tooltip";
+import Radio from "./components/Radio";
 
 
 function App() {
@@ -29,6 +30,7 @@ function App() {
            <Route path="feedbackbanner" element={<FeedbackBanner />} />
            <Route path="toasts" element={<Toasts />} />
             <Route path="tooltip" element={<Tooltip />} />
+            <Route path="radio" element={<Radio />} />
         </Route>
       </Routes>
     </BrowserRouter>

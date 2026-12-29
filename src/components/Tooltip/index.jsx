@@ -1,6 +1,6 @@
 import Tooltip from "./component";
 
-// The icon the tooltip points at. It belongs to the scene, not to the component
+
 const InfoIcon = () => (
   <svg
     viewBox="0 0 24 24"
@@ -19,7 +19,7 @@ const InfoIcon = () => (
 const description =
   "The tooltip always has a description that can take one or two lines.";
 
-// The two variations of the design
+
 const variations = [
   {
     name: "Description only",
@@ -33,7 +33,7 @@ const variations = [
 
 function TooltipDocumentation() {
   return (
-    <div className="flex flex-wrap items-start gap-96">
+    <div className="flex flex-wrap items-start gap-64">
       {variations.map((variation) => (
         <div
           key={variation.name}

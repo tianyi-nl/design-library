@@ -49,6 +49,10 @@ function Home() {
      {
       name: "Tooltip",
       path: "tooltip",
+    },
+     {
+      name: "Radio",
+      path: "radio",
     }
     
   ];
