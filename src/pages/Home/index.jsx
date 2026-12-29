@@ -45,6 +45,10 @@ function Home() {
      {
       name: "Toasts",
       path: "toasts",
+    },
+     {
+      name: "Tooltip",
+      path: "tooltip",
     }
     
   ];
