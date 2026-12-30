@@ -6,7 +6,7 @@ import Loader from "./components/Loader";
 import Tab from "./components/Tab";
 import Modal from "./components/Modal";
 import Accordion from "./components/Accordion";
-import Checkbox from "./components/Checkbox";
+import CheckboxDocumentation from "./components/CheckBox";
 import Badge from "./components/Badge";
 import FeedbackBanner from "./components/FeedbackBanner";
 import Toasts from "./components/Toasts";
@@ -25,7 +25,7 @@ function App() {
           <Route path="tab" element={<Tab />} />
           <Route path="modal" element={<Modal />} />
           <Route path="accordion" element={<Accordion />} />
-          <Route path="checkbox" element={<Checkbox />} />
+          <Route path="checkbox" element={<CheckboxDocumentation />} />
            <Route path="badge" element={<Badge />} />
            <Route path="feedbackbanner" element={<FeedbackBanner />} />
            <Route path="toasts" element={<Toasts />} />
