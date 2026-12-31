@@ -12,6 +12,8 @@ import FeedbackBanner from "./components/FeedbackBanner";
 import Toasts from "./components/Toasts";
 import Tooltip from "./components/Tooltip";
 import Radio from "./components/Radio";
+import Chip from "./components/Chip/index";
+import ChipDocumentation from "./components/Chip/index";
 
 
 function App() {
@@ -31,6 +33,7 @@ function App() {
            <Route path="toasts" element={<Toasts />} />
             <Route path="tooltip" element={<Tooltip />} />
             <Route path="radio" element={<Radio />} />
+            <Route path="chip" element={<ChipDocumentation/>} />
         </Route>
       </Routes>
     </BrowserRouter>

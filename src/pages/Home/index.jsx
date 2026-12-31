@@ -53,13 +53,16 @@ function Home() {
      {
       name: "Radio",
       path: "radio",
-    }
-    
+    },
+     {
+      name: "Chip",
+      path: "chip",
+    } 
   ];
 
   return (
     <div className="flex gap-24">
-      <div className="h-screen bg-brand-blue">
+      <div className="h-full bg-brand-blue">
         <h1 className="mt-24 mb-40 px-24 text-heading-l text-white">
           <span className="px-24 pt-24 pb-40 text-heading-l text-white">Components</span>
         </h1>
